@@ -1,26 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Đăng ký</title>
-<link rel="stylesheet" href="./register.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký</title>
+    <link rel="stylesheet" href="register.css">
 </head>
 
 <body>
+
 <div class="container">
-    <div class="form-box">
+
+    <form class="form-box" id="registerForm">
+
         <h2>Đăng ký</h2>
 
-        <input type="text" placeholder="Họ tên">
-        <input type="text" placeholder="Email">
-        <input type="password" placeholder="Mật khẩu">
-        <input type="password" placeholder="Nhập lại mật khẩu">
+        <input 
+            type="text"
+            id="username"
+            placeholder="Tên tài khoản"
+            required
+        >
 
-        <button>Đăng ký</button>
+        <input 
+            type="password"
+            id="password"
+            placeholder="Mật khẩu"
+            required
+        >
 
-        <p>Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
-    </div>
+        <input 
+            type="password"
+            id="confirmPassword"
+            placeholder="Nhập lại mật khẩu"
+            required
+        >
+
+        <button type="submit">
+            Đăng ký
+        </button>
+
+        <p>
+            Đã có tài khoản?
+            <a href="login.html">Đăng nhập</a>
+        </p>
+
+    </form>
+
 </div>
+
+<script src="register.js"></script>
 </body>
 </html>

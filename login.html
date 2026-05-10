@@ -3,37 +3,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đăng nhập</title>
-    <link rel="stylesheet" href="login.css">
+    <title>Shopee Clone</title>
+    <link rel="stylesheet" href="buynow.css">
 </head>
 
 <body>
-<div class="container">
-    <form class="form-box">
 
-        <h2>Đăng nhập</h2>
+<!-- HEADER -->
+<header class="header">
 
-        <div class="input-group">
-            <label>Email hoặc SĐT</label>
-            <input type="text" name="username" required>
+    <div class="top-header">
+
+        <div class="left-top">
+            <a href="#">Kênh người bán</a>
+            <a href="#">Tải ứng dụng</a>
         </div>
 
-        <div class="input-group">
-            <label>Mật khẩu</label>
-            <input type="password" name="password" required>
+        <div class="right-top">
+            <a href="#">Thông báo</a>
+            <a href="login.html">Đăng xuất</a>
         </div>
 
-        <button type="submit">Đăng nhập</button>
+    </div>
 
-        <div class="extra">
-            <a href="#">Quên mật khẩu?</a>
+    <div class="main-header">
+
+        <div class="logo">
+            Shopee
         </div>
 
-        <p>Chưa có tài khoản?
-            <a href="register.html">Đăng ký</a>
-        </p>
+        <div class="search-box">
 
-    </form>
-</div>
+            <input type="text" placeholder="Tìm kiếm sản phẩm...">
+
+            <button>
+                🔍
+            </button>
+
+        </div>
+
+        <div class="cart">
+            🛒
+        </div>
+
+    </div>
+
+</header>
+
+<!-- BANNER -->
+<section class="banner">
+
+    <div class="banner-left">
+        <img src="images/shopping.webp" alt="">
+    </div>
+
+    <div class="banner-right">
+
+        <img src="images/shopping (1).webp" alt="">
+        <img src="images/shopping (2).webp" alt="">
+
+    </div>
+
+</section>
+
+<!-- CATEGORY -->
+<section class="category">
+
+    <h2>Danh mục</h2>
+
+    <div class="category-list">
+
+        <div class="category-item">Thời Trang</div>
+        <div class="category-item">Điện Thoại</div>
+        <div class="category-item">Laptop</div>
+        <div class="category-item">Giày Dép</div>
+        <div class="category-item">Đồng Hồ</div>
+        <div class="category-item">Mỹ Phẩm</div>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+
+    <h2>Sản phẩm nổi bật</h2>
+
+    <div class="product-grid">
+
+        <!-- PRODUCT -->
+        <div class="product-card">
+
+            <img src="images/ao-unique.jpg" alt="">
+
+            <h3>Áo Unique</h3>
+
+            <p class="price">₫199.000</p>
+
+            <button>Mua ngay</button>
+
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="product-card">
+
+            <img src="images/shopping.avif" alt="">
+
+            <h3>Giày Sneaker</h3>
+
+            <p class="price">₫499.000</p>
+
+            <button>Mua ngay</button>
+
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="product-card">
+
+            <img src="images/shopping (1).avif" alt="">
+
+            <h3>Tai nghe Gaming</h3>
+
+            <p class="price">₫299.000</p>
+
+            <button>Mua ngay</button>
+
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="product-card">
+
+            <img src="images/shopping.avif" alt="">
+
+            <h3>Balo thời trang</h3>
+
+            <p class="price">₫159.000</p>
+
+            <button>Mua ngay</button>
+
+        </div>
+
+    </div>
+
+</section>
+
 </body>
 </html>

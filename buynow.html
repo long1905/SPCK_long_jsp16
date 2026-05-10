@@ -1,69 +1,151 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shopee Clone</title>
-    <link rel="stylesheet" href="./buynow.css">
+    <link rel="stylesheet" href="buynow.css">
 </head>
+
 <body>
 
 <!-- HEADER -->
-<div class="header">
-    <div class="header-top">
-        <div>Kênh người bán | Tải ứng dụng</div>
-        <div>Đăng ký | Đăng nhập</div>
-    </div>
+<header class="header">
 
-    <div class="header-bottom">
-        <div class="logo">Shopee</div>
+    <div class="top-header">
 
-        <div class="search-box">
-            <input type="text" placeholder="Tìm sản phẩm...">
-            <button>Tìm</button>
+        <div class="left-top">
+            <a href="#">Kênh người bán</a>
+            <a href="#">Tải ứng dụng</a>
         </div>
 
-        <div class="cart">🛒</div>
+        <div class="right-top">
+            <a href="#">Thông báo</a>
+            <a href="login.html">Đăng xuất</a>
+        </div>
+
     </div>
-</div>
+
+    <div class="main-header">
+
+        <div class="logo">
+            Shopee
+        </div>
+
+        <div class="search-box">
+
+            <input type="text" placeholder="Tìm kiếm sản phẩm...">
+
+            <button>
+                🔍
+            </button>
+
+        </div>
+
+        <div class="cart">
+            🛒
+        </div>
+
+    </div>
+
+</header>
 
 <!-- BANNER -->
-<div class="banner">
-    <img src="https://via.placeholder.com/1200x300" alt="">
-</div>
+<section class="banner">
+
+    <div class="banner-left">
+        <img src="images/shopping.webp" alt="">
+    </div>
+
+    <div class="banner-right">
+
+        <img src="images/shopping (1).webp" alt="">
+        <img src="images/shopping (2).webp" alt="">
+
+    </div>
+
+</section>
+
+<!-- CATEGORY -->
+<section class="category">
+
+    <h2>Danh mục</h2>
+
+    <div class="category-list">
+
+        <div class="category-item">Thời Trang</div>
+        <div class="category-item">Điện Thoại</div>
+        <div class="category-item">Laptop</div>
+        <div class="category-item">Giày Dép</div>
+        <div class="category-item">Đồng Hồ</div>
+        <div class="category-item">Mỹ Phẩm</div>
+
+    </div>
+
+</section>
 
 <!-- PRODUCTS -->
-<div class="products">
-    <div class="product">
-        <img src="https://via.placeholder.com/200">
-        <div class="product-name">Áo thun nam</div>
-        <div class="product-price">₫99.000</div>
+<section class="products">
+
+    <h2>Sản phẩm nổi bật</h2>
+
+    <div class="product-grid">
+
+        <!-- PRODUCT -->
+        <div class="product-card">
+
+            <img src="images/ao-unique.jpg" alt="">
+
+            <h3>Áo Unique</h3>
+
+            <p class="price">₫199.000</p>
+
+            <button>Mua ngay</button>
+
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="product-card">
+
+            <img src="images/shopping.avif" alt="">
+
+            <h3>Giày Sneaker</h3>
+
+            <p class="price">₫499.000</p>
+
+            <button>Mua ngay</button>
+
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="product-card">
+
+            <img src="images/shopping (1).avif" alt="">
+
+            <h3>Tai nghe Gaming</h3>
+
+            <p class="price">₫299.000</p>
+
+            <button>Mua ngay</button>
+
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="product-card">
+
+            <img src="images/shopping.avif" alt="">
+
+            <h3>Balo thời trang</h3>
+
+            <p class="price">₫159.000</p>
+
+            <button>Mua ngay</button>
+
+        </div>
+
     </div>
 
-    <div class="product">
-        <img src="https://via.placeholder.com/200">
-        <div class="product-name">Giày sneaker</div>
-        <div class="product-price">₫199.000</div>
-    </div>
-
-    <div class="product">
-        <img src="https://via.placeholder.com/200">
-        <div class="product-name">Tai nghe</div>
-        <div class="product-price">₫59.000</div>
-    </div>
-
-    <div class="product">
-        <img src="https://via.placeholder.com/200">
-        <div class="product-name">Balo thời trang</div>
-        <div class="product-price">₫149.000</div>
-    </div>
-
-    <div class="product">
-        <img src="https://via.placeholder.com/200">
-        <div class="product-name">Đồng hồ</div>
-        <div class="product-price">₫299.000</div>
-    </div>
-</div>
+</section>
 
 </body>
 </html>
