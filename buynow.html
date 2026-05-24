@@ -1,10 +1,26 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shopee Clone</title>
+
+    <title>LONG SHOP</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="buynow.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
 </head>
 
 <body>
@@ -12,38 +28,78 @@
 <!-- HEADER -->
 <header class="header">
 
+    <!-- TOP HEADER -->
     <div class="top-header">
 
         <div class="left-top">
-            <a href="#">Kênh người bán</a>
-            <a href="#">Tải ứng dụng</a>
+
+            <a href="#">
+                <i class="fa-solid fa-shop"></i>
+                Kênh người bán
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-mobile-screen"></i>
+                Tải ứng dụng
+            </a>
+
         </div>
 
         <div class="right-top">
-            <a href="#">Thông báo</a>
-            <a href="login.html">Đăng xuất</a>
+
+            <a href="#">
+                <i class="fa-regular fa-bell"></i>
+                Thông báo
+            </a>
+
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Đăng xuất
+            </a>
+
         </div>
 
     </div>
 
+    <!-- MAIN HEADER -->
     <div class="main-header">
 
-        <div class="logo">
-            Shopee
-        </div>
+        <!-- LOGO -->
+        <a href="index.html" class="logo">
 
+            <i class="fa-solid fa-bag-shopping"></i>
+            LONG SHOP
+
+        </a>
+
+        <!-- SEARCH -->
         <div class="search-box">
 
-            <input type="text" placeholder="Tìm kiếm sản phẩm...">
+            <input 
+                type="text"
+                placeholder="Tìm kiếm sản phẩm..."
+            >
 
             <button>
-                🔍
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
             </button>
 
         </div>
 
-        <div class="cart">
-            🛒
+        <!-- ICON -->
+        <div class="header-icons">
+         <button class="dark-btn" onclick="toggleDarkMode()">
+    🌙
+           </button>
+
+            <a href="cart.html" class="cart">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+            </a>
+
         </div>
 
     </div>
@@ -53,10 +109,32 @@
 <!-- BANNER -->
 <section class="banner">
 
+    <!-- LEFT -->
     <div class="banner-left">
-        <img src="images/shopping.webp" alt="">
+
+        <img src="images/shopping.webp" alt="banner">
+
+        <div class="banner-text">
+
+            <h1>FLASH SALE 50%</h1>
+
+            <p>
+                Mua sắm cực đã cùng LONG SHOP
+            </p>
+
+            <a href="product.html">
+
+                <button>
+                    Mua ngay
+                </button>
+
+            </a>
+
+        </div>
+
     </div>
 
+    <!-- RIGHT -->
     <div class="banner-right">
 
         <img src="images/shopping (1).webp" alt="">
@@ -66,86 +144,291 @@
 
 </section>
 
-<!-- CATEGORY -->
-<section class="category">
+<!-- FLASH SALE -->
+<section class="flash-sale">
 
-    <h2>Danh mục</h2>
+    <h2>
+        🔥 Flash Sale
+    </h2>
 
-    <div class="category-list">
-
-        <div class="category-item">Thời Trang</div>
-        <div class="category-item">Điện Thoại</div>
-        <div class="category-item">Laptop</div>
-        <div class="category-item">Giày Dép</div>
-        <div class="category-item">Đồng Hồ</div>
-        <div class="category-item">Mỹ Phẩm</div>
-
-    </div>
+    <h2>
+        02 : 12 : 45
+    </h2>
 
 </section>
 
 <!-- PRODUCTS -->
 <section class="products">
 
-    <h2>Sản phẩm nổi bật</h2>
+    <h2 class="title">
+
+        <i class="fa-solid fa-fire"></i>
+        Sản phẩm nổi bật
+
+    </h2>
 
     <div class="product-grid">
 
-        <!-- PRODUCT -->
-        <div class="product-card">
+        <!-- PRODUCT 1 -->
+        <a href="product.html" class="product-link">
 
-            <img src="images/ao-unique.jpg" alt="">
+            <div class="product-card">
 
-            <h3>Áo Unique</h3>
+                <div class="sale-tag">
+                    -20%
+                </div>
 
-            <p class="price">₫199.000</p>
+                <img src="images/ao-unique.jpg" alt="">
 
-            <button>Mua ngay</button>
+                <h3>Áo Unique</h3>
 
-        </div>
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
 
-        <!-- PRODUCT -->
-        <div class="product-card">
+                <p class="price">
+                    ₫199.000
+                </p>
 
-            <img src="images/shopping.avif" alt="">
+                <div class="product-buttons">
 
-            <h3>Giày Sneaker</h3>
+                    <button>
+                        <i class="fa-solid fa-cart-plus"></i>
+                        Mua ngay
+                    </button>
 
-            <p class="price">₫499.000</p>
+                    <button class="wish-btn">
+                        ❤️
+                    </button>
 
-            <button>Mua ngay</button>
+                </div>
 
-        </div>
+            </div>
 
-        <!-- PRODUCT -->
-        <div class="product-card">
+        </a>
 
-            <img src="images/shopping (1).avif" alt="">
+        <!-- PRODUCT 2 -->
+        <a href="product.html" class="product-link">
 
-            <h3>Tai nghe Gaming</h3>
+            <div class="product-card">
 
-            <p class="price">₫299.000</p>
+                <div class="sale-tag">
+                    -35%
+                </div>
 
-            <button>Mua ngay</button>
+                <img src="images/shopping.avif" alt="">
 
-        </div>
+                <h3>Giày Sneaker</h3>
 
-        <!-- PRODUCT -->
-        <div class="product-card">
+                <div class="rating">
+                    ⭐⭐⭐⭐☆
+                </div>
 
-            <img src="images/shopping.avif" alt="">
+                <p class="price">
+                    ₫499.000
+                </p>
 
-            <h3>Balo thời trang</h3>
+                <div class="product-buttons">
 
-            <p class="price">₫159.000</p>
+                    <button>
+                        <i class="fa-solid fa-cart-plus"></i>
+                        Mua ngay
+                    </button>
 
-            <button>Mua ngay</button>
+                    <button class="wish-btn">
+                        ❤️
+                    </button>
 
-        </div>
+                </div>
+
+            </div>
+
+        </a>
+
+        <!-- PRODUCT 3 -->
+        <a href="product.html" class="product-link">
+
+            <div class="product-card">
+
+                <div class="sale-tag">
+                    -15%
+                </div>
+
+                <img src="images/shopping (1).avif" alt="">
+
+                <h3>Tai nghe Gaming</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p class="price">
+                    ₫299.000
+                </p>
+
+                <div class="product-buttons">
+
+                    <button>
+                        <i class="fa-solid fa-cart-plus"></i>
+                        Mua ngay
+                    </button>
+
+                    <button class="wish-btn">
+                        ❤️
+                    </button>
+
+                </div>
+
+            </div>
+
+        </a>
+
+        <!-- PRODUCT 4 -->
+        <a href="product.html" class="product-link">
+
+            <div class="product-card">
+
+                <div class="sale-tag">
+                    -40%
+                </div>
+
+                <img src="images/shopping (3).webp" alt="">
+
+                <h3>Hoodie Basic</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p class="price">
+                    ₫399.000
+                </p>
+
+                <div class="product-buttons">
+
+                    <button>
+                        <i class="fa-solid fa-cart-plus"></i>
+                        Mua ngay
+                    </button>
+
+                    <button class="wish-btn">
+                        ❤️
+                    </button>
+
+                </div>
+
+            </div>
+
+        </a>
+
+        <!-- PRODUCT 5 -->
+        <a href="product.html" class="product-link">
+
+            <div class="product-card">
+
+                <div class="sale-tag">
+                    -25%
+                </div>
+
+                <img src="images/shopping (4).webp" alt="">
+
+                <h3>Streetwear Jacket</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐☆
+                </div>
+
+                <p class="price">
+                    ₫599.000
+                </p>
+
+                <div class="product-buttons">
+
+                    <button>
+                        <i class="fa-solid fa-cart-plus"></i>
+                        Mua ngay
+                    </button>
+
+                    <button class="wish-btn">
+                        ❤️
+                    </button>
+
+                </div>
+
+            </div>
+
+        </a>
+
+        <!-- PRODUCT 6 -->
+        <a href="product.html" class="product-link">
+
+            <div class="product-card">
+
+                <div class="sale-tag">
+                    NEW
+                </div>
+
+                <img src="images/pngtree-blank-sweatshirt-png-image_12664874.png" alt="">
+
+                <h3>Blank Sweatshirt</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p class="price">
+                    ₫349.000
+                </p>
+
+                <div class="product-buttons">
+
+                    <button>
+                        <i class="fa-solid fa-cart-plus"></i>
+                        Mua ngay
+                    </button>
+
+                    <button class="wish-btn">
+                        ❤️
+                    </button>
+
+                </div>
+
+            </div>
+
+        </a>
 
     </div>
 
 </section>
+
+<!-- STICKERS -->
+<div class="sticker sticker-1">
+    🔥
+</div>
+
+<div class="sticker sticker-2">
+    🛍️
+</div>
+
+<div class="sticker sticker-3">
+    ✨
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <h3>
+        LONG SHOP © 2026
+    </h3>
+
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
+</footer>
 
 </body>
 </html>

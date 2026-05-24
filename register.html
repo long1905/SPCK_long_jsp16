@@ -1,54 +1,213 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đăng ký</title>
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Đăng ký LONG SHOP</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="register.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
 </head>
 
 <body>
 
-<div class="container">
+<!-- BACKGROUND -->
+<div class="circle one"></div>
+<div class="circle two"></div>
 
-    <form class="form-box" id="registerForm">
+<!-- HEADER -->
+<header class="header">
 
-        <h2>Đăng ký</h2>
+    <a href="buynow.html" class="logo">
 
-        <input 
-            type="text"
-            id="username"
-            placeholder="Tên tài khoản"
-            required
-        >
+        <i class="fa-solid fa-bag-shopping"></i>
 
-        <input 
-            type="password"
-            id="password"
-            placeholder="Mật khẩu"
-            required
-        >
+        LONG SHOP
 
-        <input 
-            type="password"
-            id="confirmPassword"
-            placeholder="Nhập lại mật khẩu"
-            required
-        >
+    </a>
 
-        <button type="submit">
-            Đăng ký
-        </button>
+    <a href="login.html"
+    class="login-link">
 
-        <p>
-            Đã có tài khoản?
-            <a href="login.html">Đăng nhập</a>
-        </p>
+        Đăng nhập
 
-    </form>
+    </a>
 
-</div>
+</header>
+
+<!-- MAIN -->
+<section class="main">
+
+    <!-- LEFT -->
+    <div class="banner">
+
+        <img src="images/shopping (3).webp">
+
+        <div class="overlay"></div>
+
+        <div class="banner-text">
+
+            <h1>
+                Tham gia LONG SHOP
+            </h1>
+
+            <p>
+                Khám phá thế giới thời trang hiện đại 🔥
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="container">
+
+        <form class="form-box"
+        id="registerForm">
+
+            <h2>
+                Đăng ký
+            </h2>
+
+            <p class="sub-text">
+
+                Tạo tài khoản để bắt đầu mua sắm
+
+            </p>
+
+            <!-- USERNAME -->
+            <div class="input-box">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Tên tài khoản"
+                    required
+                >
+
+            </div>
+
+            <!-- EMAIL -->
+            <div class="input-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input
+                    type="email"
+                    placeholder="Email"
+                    required
+                >
+
+            </div>
+
+            <!-- PASSWORD -->
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Mật khẩu"
+                    required
+                >
+
+            </div>
+
+            <!-- CONFIRM -->
+            <div class="input-box">
+
+                <i class="fa-solid fa-shield-heart"></i>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Nhập lại mật khẩu"
+                    required
+                >
+
+            </div>
+
+            <!-- BUTTON -->
+            <button
+            type="submit"
+            class="register-btn">
+
+                Tạo tài khoản
+
+            </button>
+
+            <!-- LINE -->
+            <div class="line">
+
+                <span>
+                    HOẶC
+                </span>
+
+            </div>
+
+            <!-- SOCIAL -->
+            <div class="social-login">
+
+                <button type="button"
+                class="facebook-btn">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                    Facebook
+
+                </button>
+
+                <button type="button"
+                class="google-btn">
+
+                    <i class="fa-brands fa-google"></i>
+
+                    Google
+
+                </button>
+
+            </div>
+
+            <!-- LOGIN -->
+            <p class="login-text">
+
+                Đã có tài khoản?
+
+                <a href="login.html">
+
+                    Đăng nhập
+
+                </a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
 
 <script src="register.js"></script>
+
 </body>
 </html>

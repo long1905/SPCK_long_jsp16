@@ -1,151 +1,206 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shopee Clone</title>
-    <link rel="stylesheet" href="buynow.css">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>LONG SHOP Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="login.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
 </head>
 
 <body>
 
+<!-- BACKGROUND DECOR -->
+<div class="circle one"></div>
+<div class="circle two"></div>
+
 <!-- HEADER -->
 <header class="header">
 
-    <div class="top-header">
+    <a href="buynow.html" class="logo">
 
-        <div class="left-top">
-            <a href="#">Kênh người bán</a>
-            <a href="#">Tải ứng dụng</a>
-        </div>
+        <i class="fa-solid fa-bag-shopping"></i>
 
-        <div class="right-top">
-            <a href="#">Thông báo</a>
-            <a href="login.html">Đăng xuất</a>
-        </div>
+        <span>LONG SHOP</span>
 
-    </div>
+    </a>
 
-    <div class="main-header">
+    <a href="#" class="help-btn">
 
-        <div class="logo">
-            Shopee
-        </div>
+        Bạn cần giúp đỡ?
 
-        <div class="search-box">
-
-            <input type="text" placeholder="Tìm kiếm sản phẩm...">
-
-            <button>
-                🔍
-            </button>
-
-        </div>
-
-        <div class="cart">
-            🛒
-        </div>
-
-    </div>
+    </a>
 
 </header>
 
-<!-- BANNER -->
-<section class="banner">
+<!-- MAIN -->
+<section class="main">
 
-    <div class="banner-left">
-        <img src="images/shopping.webp" alt="">
+    <!-- LEFT -->
+    <div class="banner">
+
+        <img src="images/shopping.webp">
+
+        <div class="banner-overlay"></div>
+
+        <div class="banner-text">
+
+            <h1>
+                Mua sắm thả ga
+            </h1>
+
+            <p>
+                Giảm giá cực sốc mỗi ngày 🔥
+            </p>
+
+        </div>
+
     </div>
 
-    <div class="banner-right">
+    <!-- RIGHT -->
+    <div class="login-container">
 
-        <img src="images/shopping (1).webp" alt="">
-        <img src="images/shopping (2).webp" alt="">
+        <form id="loginForm"
+        class="form-box">
+
+            <h2>
+                Đăng nhập
+            </h2>
+
+            <p class="welcome-text">
+
+                Chào mừng bạn quay trở lại 👋
+
+            </p>
+
+            <!-- USERNAME -->
+            <div class="input-box">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Email / Số điện thoại"
+                    required
+                >
+
+            </div>
+
+            <!-- PASSWORD -->
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Mật khẩu"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="show-btn"
+                    onclick="togglePassword()"
+                >
+                    👁️
+                </button>
+
+            </div>
+
+            <!-- LOGIN BUTTON -->
+            <button
+            type="submit"
+            class="login-btn">
+
+                Đăng nhập
+
+            </button>
+
+            <!-- EXTRA -->
+            <div class="extra">
+
+                <a href="#">
+                    Quên mật khẩu
+                </a>
+
+                <a href="#">
+                    Đăng nhập bằng SMS
+                </a>
+
+            </div>
+
+            <!-- LINE -->
+            <div class="line">
+
+                <span>
+                    HOẶC
+                </span>
+
+            </div>
+
+            <!-- SOCIAL -->
+            <div class="social-login">
+
+                <button type="button"
+                class="facebook-btn">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                    Facebook
+
+                </button>
+
+                <button type="button"
+                class="google-btn">
+
+                    <i class="fa-brands fa-google"></i>
+
+                    Google
+
+                </button>
+
+            </div>
+
+            <!-- REGISTER -->
+            <p class="register-text">
+
+                Chưa có tài khoản?
+
+                <a href="register.html">
+
+                    Đăng ký ngay
+
+                </a>
+
+            </p>
+
+        </form>
 
     </div>
 
 </section>
 
-<!-- CATEGORY -->
-<section class="category">
-
-    <h2>Danh mục</h2>
-
-    <div class="category-list">
-
-        <div class="category-item">Thời Trang</div>
-        <div class="category-item">Điện Thoại</div>
-        <div class="category-item">Laptop</div>
-        <div class="category-item">Giày Dép</div>
-        <div class="category-item">Đồng Hồ</div>
-        <div class="category-item">Mỹ Phẩm</div>
-
-    </div>
-
-</section>
-
-<!-- PRODUCTS -->
-<section class="products">
-
-    <h2>Sản phẩm nổi bật</h2>
-
-    <div class="product-grid">
-
-        <!-- PRODUCT -->
-        <div class="product-card">
-
-            <img src="images/ao-unique.jpg" alt="">
-
-            <h3>Áo Unique</h3>
-
-            <p class="price">₫199.000</p>
-
-            <button>Mua ngay</button>
-
-        </div>
-
-        <!-- PRODUCT -->
-        <div class="product-card">
-
-            <img src="images/shopping.avif" alt="">
-
-            <h3>Giày Sneaker</h3>
-
-            <p class="price">₫499.000</p>
-
-            <button>Mua ngay</button>
-
-        </div>
-
-        <!-- PRODUCT -->
-        <div class="product-card">
-
-            <img src="images/shopping (1).avif" alt="">
-
-            <h3>Tai nghe Gaming</h3>
-
-            <p class="price">₫299.000</p>
-
-            <button>Mua ngay</button>
-
-        </div>
-
-        <!-- PRODUCT -->
-        <div class="product-card">
-
-            <img src="images/shopping.avif" alt="">
-
-            <h3>Balo thời trang</h3>
-
-            <p class="price">₫159.000</p>
-
-            <button>Mua ngay</button>
-
-        </div>
-
-    </div>
-
-</section>
+<script src="login.js"></script>
 
 </body>
 </html>

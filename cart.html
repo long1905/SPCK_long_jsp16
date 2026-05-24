@@ -1,22 +1,219 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
     <title>Giỏ hàng</title>
+
     <link rel="stylesheet" href="cart.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
 </head>
 
 <body>
 
-<header>
-    <h1>🛒 Giỏ hàng của bạn</h1>
+<!-- HEADER -->
+<header class="cart-header">
+
+    <a href="buynow.html" class="logo">
+
+        <i class="fa-solid fa-bag-shopping"></i>
+        LONG SHOP
+
+    </a>
+
+    <div class="header-right">
+
+        <a href="buynow.html">
+            <i class="fa-solid fa-house"></i>
+            Trang chủ
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-heart"></i>
+            Yêu thích
+        </a>
+
+    </div>
+
 </header>
 
-<div class="cart-container" id="cartContainer">
+<!-- PAGE TITLE -->
+<div class="page-title">
+
+    <h1>
+        🛒 Giỏ hàng của bạn
+    </h1>
+
+    <p>
+        Kiểm tra sản phẩm trước khi thanh toán
+    </p>
 
 </div>
 
-<script src="cart.js"></script>
+<!-- CART -->
+<section class="cart-container">
+
+    <!-- LEFT -->
+    <div class="cart-items">
+
+        <!-- ITEM 1 -->
+        <div class="cart-item">
+
+            <img src="images/ao-unique.jpg">
+
+            <div class="item-info">
+
+                <h3>Áo Unique</h3>
+
+                <p class="desc">
+                    Streetwear Premium Edition
+                </p>
+
+                <p class="price">
+                    ₫199.000
+                </p>
+
+                <div class="quantity">
+
+                    <button>-</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+            </div>
+
+            <button class="delete-btn">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="cart-item">
+
+            <img src="images/shopping.avif">
+
+            <div class="item-info">
+
+                <h3>Giày Sneaker</h3>
+
+                <p class="desc">
+                    New Collection 2026
+                </p>
+
+                <p class="price">
+                    ₫499.000
+                </p>
+
+                <div class="quantity">
+
+                    <button>-</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+            </div>
+
+            <button class="delete-btn">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="checkout-box">
+
+        <h2>
+            Tóm tắt đơn hàng
+        </h2>
+
+        <!-- SUMMARY -->
+        <div class="summary">
+
+            <p>Tạm tính</p>
+
+            <span>₫698.000</span>
+
+        </div>
+
+        <div class="summary">
+
+            <p>Phí vận chuyển</p>
+
+            <span>₫30.000</span>
+
+        </div>
+
+        <div class="summary">
+
+            <p>Voucher</p>
+
+            <span class="discount">
+                -₫50.000
+            </span>
+
+        </div>
+
+        <div class="summary total">
+
+            <p>Tổng cộng</p>
+
+            <span>₫678.000</span>
+
+        </div>
+
+        <!-- INPUT -->
+        <div class="voucher-box">
+
+            <input
+            type="text"
+            placeholder="Nhập mã giảm giá">
+
+            <button>
+                Áp dụng
+            </button>
+
+        </div>
+
+        <!-- CHECKOUT -->
+        <button class="checkout-btn">
+
+            <i class="fa-solid fa-credit-card"></i>
+            Thanh toán ngay
+
+        </button>
+
+    </div>
+
+</section>
+
 </body>
 </html>

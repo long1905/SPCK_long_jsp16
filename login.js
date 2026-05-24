@@ -1,17 +1,44 @@
+// SHOW PASSWORD
+function togglePassword(){
+
+    const password = document.getElementById("password");
+
+    if(password.type === "password"){
+
+        password.type = "text";
+
+    }else{
+
+        password.type = "password";
+
+    }
+
+}
+
+// LOGIN
 const form = document.getElementById("loginForm");
 
 form.addEventListener("submit", function(e){
 
     e.preventDefault();
 
-    const username = document.getElementById("username").value;
-    const password = document.getElementById("password").value;
+    const username =
+        document.getElementById("username").value;
 
-    // lấy tài khoản đã lưu
-    const savedUser = localStorage.getItem("username");
-    const savedPass = localStorage.getItem("password");
+    const password =
+        document.getElementById("password").value;
 
-    if(username === savedUser && password === savedPass){
+    // lấy tài khoản đã đăng ký
+    const savedUser =
+        localStorage.getItem("username");
+
+    const savedPass =
+        localStorage.getItem("password");
+
+    if(
+        username === savedUser &&
+        password === savedPass
+    ){
 
         alert("Đăng nhập thành công!");
 
